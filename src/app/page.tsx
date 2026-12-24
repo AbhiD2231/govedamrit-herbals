@@ -1,3 +1,4 @@
+import Navbar from "@/components/Navbar";
 import ExpertProfiles from "@/components/ExpertProfiles";
 import ConditionsSection from "@/components/ConditionsSection";
 import Image from "next/image";
@@ -9,74 +10,7 @@ export default function Home() {
 
       {/* ================= NAVBAR ================= */}
 
-      <header className="sticky top-0 z-50 border-b border-[#1F4E37]/10 bg-[#F7F7F2]/95 shadow-sm backdrop-blur">
-        <div className="mx-auto flex h-20 max-w-7xl items-center justify-between px-5 md:px-8">
-
-          {/* LOGO */}
-
-          <a href="#home" className="flex shrink-0 items-center gap-3">
-
-            <div className="relative h-12 w-12 shrink-0 overflow-hidden rounded-full">
-              <Image
-                src="/images/logo.png"
-                alt="GoVedAmrit Herbals Logo"
-                fill
-                priority
-                sizes="48px"
-                className="object-contain"
-              />
-            </div>
-
-            <div>
-              <h1 className="text-lg font-bold tracking-wide text-[#1F4E37]">
-                GoVedAmrit
-              </h1>
-
-              <p className="text-xs tracking-[3px] text-[#C9A227]">
-                HERBALS
-              </p>
-            </div>
-
-          </a>
-
-          {/* NAVIGATION */}
-
-          <nav className="hidden items-center gap-8 md:flex">
-
-            <a href="#home" className="text-sm font-medium text-[#1F4E37] transition hover:text-[#C9A227]">
-              Home
-            </a>
-
-            <a
-  href="/doctors"
-  className="text-sm font-medium text-[#1F4E37] transition hover:text-[#C9A227]"
->
-  Doctors
-</a>
-
-            <a href="#about" className="text-sm font-medium text-[#1F4E37] transition hover:text-[#C9A227]">
-              About Us
-            </a>
-
-            <a href="#products" className="text-sm font-medium text-[#1F4E37] transition hover:text-[#C9A227]">
-              Products
-            </a>
-
-            <a href="#contact" className="text-sm font-medium text-[#1F4E37] transition hover:text-[#C9A227]">
-              Contact
-            </a>
-
-          </nav>
-
-          <a
-            href="#contact"
-            className="rounded-full bg-[#1F4E37] px-5 py-3 text-sm font-semibold text-white shadow-md transition hover:bg-[#C9A227] hover:text-[#173B2B]"
-          >
-            Enquire Now
-          </a>
-
-        </div>
-      </header>
+    <Navbar />
 
 
       {/* ================= HERO SECTION ================= */}
