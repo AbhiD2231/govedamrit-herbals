@@ -1,3 +1,4 @@
+import ExpertProfiles from "@/components/ExpertProfiles";
 import ConditionsSection from "@/components/ConditionsSection";
 import Image from "next/image";
 import ProductListing from "@/components/ProductListing";
@@ -45,6 +46,13 @@ export default function Home() {
             <a href="#home" className="text-sm font-medium text-[#1F4E37] transition hover:text-[#C9A227]">
               Home
             </a>
+
+            <a
+  href="/doctors"
+  className="text-sm font-medium text-[#1F4E37] transition hover:text-[#C9A227]"
+>
+  Doctors
+</a>
 
             <a href="#about" className="text-sm font-medium text-[#1F4E37] transition hover:text-[#C9A227]">
               About Us
@@ -327,6 +335,29 @@ export default function Home() {
           </div>
 
 
+                    {/* PRODUCT 04 - GUTAMRIT */}
+
+          <div className="mb-12">
+
+            <ProductListing
+              number="04"
+              name="GutAmrit"
+              description="Explore GutAmrit from GoVedAmrit Herbals. View its 30 ml dropper bottle packaging, composition and available product information."
+              images={[
+                "/images/products/gutamrit/gutamrit-main.jpeg",
+                "/images/products/gutamrit/gutamrit-composition.jpeg",
+                "/images/products/gutamrit/gutamrit-benefits.jpeg",
+              ]}
+              features={[
+                "Product Information",
+                "Composition",
+                "Ingredient Details",
+              ]}
+            />
+
+          </div>
+
+
           {/* UPCOMING PRODUCTS */}
 
           <div className="mt-16 text-center">
@@ -342,7 +373,9 @@ export default function Home() {
 
       </section>
 
-      <ConditionsSection />
+
+
+<ConditionsSection />
 
 
       {/* ================= CONTACT SECTION ================= */}
