@@ -9,7 +9,7 @@ export default function Navbar() {
 
   const navLinks = [
     { name: "Home", href: "#home" },
-    { name: "Doctors", href: "/doctors" },
+   { name: "Our Team", href: "/doctors" },
     { name: "About Us", href: "#about" },
     { name: "Products", href: "#products" },
     { name: "Contact", href: "#contact" },

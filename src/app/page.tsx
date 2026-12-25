@@ -197,8 +197,34 @@ export default function Home() {
           </div>
 
 
-          {/* PRODUCT 01 - DIAAMRIT */}
 
+          {/* PRODUCT 01 - Seabuckthorn OMEGA CAPSULES */}
+
+          <div className="mb-12">
+
+            <ProductListing
+              number="03"
+              name="Seabuckthorn Omega Capsules"
+              description="Explore GoVedAmrit Omega Capsules featuring sea buckthorn. View product packaging, composition and available product information."
+              images={[
+                "/images/products/omega/omega-product-single.jpeg",
+                "/images/products/omega/omega-product-pair.jpeg",
+                "/images/products/omega/omega-benefits.jpeg",
+                "/images/products/omega/omega-composition.jpeg",
+                "/images/products/omega/omega-capsules.jpeg",
+                "/images/products/omega/omega-lifestyle.jpeg",
+              ]}
+              features={[
+                "Sea Buckthorn",
+                "Omega 3, 6, 7, 9",
+                "Composition Details",
+              ]}
+            />
+
+          </div>
+
+
+          {/* PRODUCT 02 - DIAAMRIT */}
           <div className="mb-12">
 
             <ProductListing
@@ -220,56 +246,7 @@ export default function Home() {
           </div>
 
 
-          {/* PRODUCT 02 - PAIN OIL */}
-
-          <div className="mb-12">
-
-            <ProductListing
-              number="02"
-              name="Pain Oil"
-              description="Discover GoVedAmrit Pain Oil. Explore its product packaging, composition and available product information."
-              images={[
-                "/images/products/pain-oil/pain-oil-main.jpeg",
-                "/images/products/pain-oil/pain-oil-benefits.jpeg",
-                "/images/products/pain-oil/pain-oil-composition.jpeg",
-              ]}
-              features={[
-                "Product Information",
-                "Composition",
-                "Usage Information",
-              ]}
-            />
-
-          </div>
-
-
-          {/* PRODUCT 03 - OMEGA CAPSULES */}
-
-          <div className="mb-12">
-
-            <ProductListing
-              number="03"
-              name="Omega Capsules"
-              description="Explore GoVedAmrit Omega Capsules featuring sea buckthorn. View product packaging, composition and available product information."
-              images={[
-                "/images/products/omega/omega-product-single.jpeg",
-                "/images/products/omega/omega-product-pair.jpeg",
-                "/images/products/omega/omega-benefits.jpeg",
-                "/images/products/omega/omega-composition.jpeg",
-                "/images/products/omega/omega-capsules.jpeg",
-                "/images/products/omega/omega-lifestyle.jpeg",
-              ]}
-              features={[
-                "Sea Buckthorn",
-                "Omega 3, 6, 7, 9",
-                "Composition Details",
-              ]}
-            />
-
-          </div>
-
-
-                    {/* PRODUCT 04 - GUTAMRIT */}
+           {/* PRODUCT 03 - GUTAMRIT */}
 
           <div className="mb-12">
 
@@ -290,6 +267,30 @@ export default function Home() {
             />
 
           </div>
+
+
+          {/* PRODUCT 04 - PAIN OIL */}
+
+          <div className="mb-12">
+
+            <ProductListing
+              number="02"
+              name="PainRelief Oil"
+              description="Discover GoVedAmrit Pain Oil. Explore its product packaging, composition and available product information."
+              images={[
+                "/images/products/pain-oil/pain-oil-main.jpeg",
+                "/images/products/pain-oil/pain-oil-benefits.jpeg",
+                "/images/products/pain-oil/pain-oil-composition.jpeg",
+              ]}
+              features={[
+                "Product Information",
+                "Composition",
+                "Usage Information",
+              ]}
+            />
+
+          </div>
+
 
 
           {/* UPCOMING PRODUCTS */}
